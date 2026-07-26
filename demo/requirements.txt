@@ -1,0 +1,2 @@
+# No third-party runtime dependencies.
+# Tkinter must be available in the Python installation.
