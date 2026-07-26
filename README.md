@@ -595,8 +595,22 @@ This repository is proprietary and provided for viewing and evaluation purposes 
 
 See the [LICENSE](LICENSE) file for full terms.
 
+
 ---
 
+
+## Public Demo
+
+A portfolio-safe, clean-room demonstration of the Hybrid Setup Comparison Dashboard is available in the [`demo/`](demo/) directory.
+
+The demo uses synthetic data and does not include proprietary setup rules, trained models, private datasets, broker connectivity, production backtest logic, credentials, or live trading functionality.
+
+[View public demo documentation](demo/README.md)
+
+![Hybrid Setup Comparison Dashboard Public Demo](images/public-demo.png)
+
+
+---
 
 ## Risk Disclaimer
 
